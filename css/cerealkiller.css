@@ -1,0 +1,29 @@
+/* Cereal Killer project details and mixed-media gallery. */
+.cereal-killer .meta-line {
+    gap: var(--space-md);
+}
+
+.cereal-killer .meta-label {
+    flex-shrink: 0;
+}
+
+.cereal-killer .meta-line > span:last-child {
+    min-width: 0;
+    text-align: right;
+}
+
+.cereal-gallery {
+    align-items: start;
+}
+
+/* Keep each photograph's full composition. */
+.cereal-gallery .asset-wrapper img {
+    height: auto;
+}
+
+/* Match the first pair's height while retaining the full vertical BTS video. */
+@media (min-width: 900px) {
+    .cereal-gallery > .asset-group:first-child .youtube-embed {
+        aspect-ratio: 2 / 3;
+    }
+}
